@@ -1,6 +1,6 @@
 
 import React from "react";
-import Image from "../images/Profile.jpg";
+import Image from "../assets/profile.jpg";
 import { motion } from "framer-motion";
 import { FaGithub, FaLinkedin, FaWhatsapp } from "react-icons/fa";
 

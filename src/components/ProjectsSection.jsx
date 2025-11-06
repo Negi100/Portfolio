@@ -6,7 +6,7 @@ const projects = [
   {
     title: "YouTube Clone",
     description:
-      "A real-time chat application built with React and Firebase that supports instant messaging, live status, and modern UI.",
+      "A YouTube Clone Project that allows users to browse, search, and play videos with a modern UI built using React and YouTube Data API.",
     tech: ["React", "Tailwind CSS", " Context API"],
     github: "https://github.com/Negi100/YouTube-Clone",
     demo: "https://lucky-you-tube-clone.netlify.app/",
@@ -24,7 +24,7 @@ const projects = [
   {
     title: "ExpenseTracker",
     description:
-      "A sleek weather app that displays current conditions and 7-day forecasts using OpenWeather API and geolocation.",
+      "An Expense Tracker Project that helps users record, categorize, and analyze their daily expenses with real-time balance updates and a clean, responsive interface.",
     tech: ["HTML", "CSS", "JavaScript", "API"],
     github: "https://github.com/Negi100/Expense-Tracker-",
     demo: "https://expense-tracker-inreact.netlify.app",
